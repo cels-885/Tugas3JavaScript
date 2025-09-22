@@ -5,7 +5,15 @@ let produkToko = [
 ];
 
 function tambahProduk(nama, harga, stok) {
-    
+    let idBaru = produkToko.length > 0 ? produkToko[produkToko.length - 1].id + 1 : 1;
+    let produkBaru = {
+        id: idBaru,
+        nama: nama,
+        harga: harga,
+        stok: stok
+    };
+    produkToko.push(produkBaru)
+    document.write(`<p>Produk <b>${nama}</b> berhasil ditambahkan! </p>`)
 }
 
 function hapusProduk(id) {
